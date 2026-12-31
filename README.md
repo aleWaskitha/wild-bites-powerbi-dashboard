@@ -7,8 +7,8 @@ dan produk pada periode **Januari 2023 – Desember 2024**.
 
 *Catatan: Nama **Wild Bites** merupakan konsep branding fiktif menggunakan dataset retail latihan.*
 
-![Sales & Discount](Images/Page1.png)
-![Segment Profitability](Images/Page2.png)
+![Sales & Discount](Images/Page1.jpg)
+![Segment Profitability](Images/Page2.jpg)
 
 ## Data Modeling & Teknis
 - **ETL & Data Prep:** Power Query (promosi header, penyesuaian tipe data, pembersihan data).
